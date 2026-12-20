@@ -17,7 +17,7 @@ This post is not a walkthrough of what I did in order to create the EtherChannel
 *No configurations are done in the Packet Tracer topology as the picture itself is only used as a reference of what my environment looks like*
 
 
-- 2 EtherChannel bundles (by using the PAgP Cisco's Protocol) across all 3 switches (Po1 and Po2 are labeled on the screenshot).
+- 2 EtherChannel bundles (by using Cisco's `PAgP` Protocol) across all 3 switches (Po1 and Po2 are labeled on the screenshot).
 
 <mark>Po2:<mark>
 
