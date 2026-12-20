@@ -72,7 +72,7 @@ VLAN 60: Printers & Scanners
 <mark>There might be some stuff I might've missed on the labs I completed previously as I am mostly doing them by reviewing my notes/what I know from the top of my head. I will try with the best of my ability to complete them with all of the information from within that topic.<mark>
 
 ## Incoming Future Projects/Labs
-- Purchase a Cisco Firewall with built-in VPN
+- Purchase a Cisco Firewall with a built-in VPN
 - Purchase another Cisco 1921 Router in order to complete VRRP (Virtual Router Redundancy Protocol) and OSPF.
 
 ## TikTok Networking Page
